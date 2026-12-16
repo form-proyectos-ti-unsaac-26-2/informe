@@ -19,4 +19,4 @@ carpeta fechada con su fuente LaTeX y, si corresponde, su PDF compilado local
 
 | Carpeta | Actividad | Estado |
 | --- | --- | --- |
-| `2026-12-15_ficha_calidad_recursos_comunicaciones/` | Ficha de lectura y práctica guiada «¿Es suficiente instalar los equipos?» (caso TDR videoconferencia 2021, sesión del 15/12/2026). Base `Template-Reporte` de `~/tex-documents/templates/reporte`. | Resuelta y entregada en Classroom; fuente LaTeX versionada, PDF local. |
+| `2026-12-15_ficha_calidad_recursos_comunicaciones/` | Ficha de lectura y práctica guiada «¿Es suficiente instalar los equipos?» (caso TDR videoconferencia 2021, sesión del 15/12/2026). Base `Template-Reporte` de `~/tex-documents/templates/reporte`. | Resuelta y entregada en Classroom; fuente LaTeX y versión Markdown versionadas, PDF local. |

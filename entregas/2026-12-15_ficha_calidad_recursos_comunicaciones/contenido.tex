@@ -1,0 +1,270 @@
+% Contenido de la ficha de lectura y práctica guiada del 15/12/2026.
+% Caso didáctico basado en el TDR histórico de videoconferencia (2021).
+% Los criterios y resultados ampliados son supuestos para la práctica.
+
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Grupo:} & Gatos Conectando \\
+\textbf{Integrantes:} & Paul Andre Auccacusi Huanca (211355) \\
+ & Jose Carlos Leon Maldonado (215786) \\
+ & David Fernando Prieto Cardoso (210179) \\
+\textbf{Curso:} & IF483BIN Formulación y Proyectos de TI \\
+\textbf{Docente:} & Luz Indira Ticona Felix \\
+\textbf{Fecha:} & 15/12/2026 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Contexto y decisión técnica}
+
+La EPIIS--UNSAAC requiere una sala de videoconferencia para actividades
+educativas, de investigación y comunicación remota. El TDR histórico de 2021
+propone un sistema integrado con pantalla interactiva de 75 pulgadas y
+resolución 4K, video 1080p, audio y dispositivo táctil; la Escuela es
+responsable de la supervisión y control de la instalación. El valor referencial
+de S/\,45\,281,56 y el marco normativo del TDR son históricos y no se usan como
+precios ni normas vigentes.
+
+En el escenario simulado, el proveedor informa que los equipos están instalados
+y solicita la conformidad. La revisión preliminar arroja los resultados de la
+Tabla~\ref{tab:revision}. Los criterios adicionales y resultados de esta ficha
+son supuestos didácticos y no hechos históricos ni cláusulas del TDR original.
+
+\begin{table}[H]
+\centering
+\caption{Revisión preliminar y lectura para la conformidad.}
+\label{tab:revision}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{T{1.9cm}T{3.8cm}T{4.0cm}T{6.5cm}}
+\toprule
+\textbf{Elemento} & \textbf{Condición esperada} & \textbf{Resultado preliminar} & \textbf{Lectura para la decisión} \\
+\midrule
+Pantalla & 75 pulgadas y 4K & Cumple & Conforme en la especificación; anexar ficha técnica y registro de inspección física. \\
+Cámara & Video 1080p & Cumple & Conforme en la especificación; documentar modelo, configuración y prueba de imagen. \\
+Audio & Voz inteligible en los asientos previstos & Dificultades desde algunos asientos & \textbf{No conforme}: afecta la finalidad de comunicación; requiere medición por asiento y corrección. \\
+Integración & Funcionamiento conjunto & Fallas intermitentes & \textbf{No conforme}: reproducir en prueba controlada, corregir y reverificar. \\
+Continuidad & 30 min estables bajo red definida & Dos interrupciones & \textbf{No conforme}: la condición no se cumple; precisar red y registrar causas. \\
+Capacitación & Operadores inician reunión sin ayuda & No comprobada & \textbf{Pendiente de evidencia}: no se considera cumplida sin piloto y registro. \\
+Documentación & Manuales y configuraciones & Incompletos & \textbf{No conforme}: completar índice, versiones y entrega formal. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Decisión técnica: no corresponde otorgar la conformidad.} La instalación
+física demuestra que los equipos fueron montados, pero no demuestra que el
+sistema cumpla los requisitos ni que la solución cumpla su finalidad. \emph{Un
+entregable instalado no es lo mismo que un entregable verificado ni que un
+entregable aceptado.} Las observaciones críticas son el audio deficiente en
+algunos asientos, las fallas intermitentes de integración y las dos
+interrupciones en 30 minutos; además, la capacitación no está comprobada y la
+documentación está incompleta. La promesa del proveedor de corregir después no
+sustituye la evidencia de cumplimiento: la institución debe registrar las no
+conformidades, exigir un plan de corrección y reverificación bajo las mismas
+condiciones y, solo cuando los criterios obligatorios estén conformes, emitir
+la aceptación formal por la autoridad competente.
+
+\section{Definir cómo verificar la calidad}
+
+Los criterios de la Tabla~\ref{tab:calidad} son propuestas verificables para
+la práctica; los umbrales deben acordarse y documentarse antes de ejecutar las
+pruebas. No se confunde una especificación del equipo (por ejemplo, ``75
+pulgadas'' o ``1080p'') con el resultado de una prueba.
+
+\begin{table}[H]
+\centering
+\caption{Criterios de aceptación, pruebas y evidencias para cuatro entregables.}
+\label{tab:calidad}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{T{1.4cm}T{3.25cm}T{4.35cm}T{3.55cm}T{3.15cm}}
+\toprule
+\textbf{Entregable} & \textbf{Requisito} & \textbf{Criterio de aceptación} & \textbf{Prueba} & \textbf{Evidencia} \\
+\midrule
+Pantalla &
+Pantalla interactiva de 75 pulgadas y resolución 4K, con función táctil (TDR histórico, §7.2). &
+Medida diagonal de 75 pulgadas y resolución nativa 4K (3840\,$\times$\,2160); respuesta táctil correcta en 10 de 10 pulsaciones de prueba. &
+Inspección física y documental; prueba funcional táctil con configuración definitiva. &
+Ficha técnica del modelo, fotografía/medición, protocolo de prueba firmado. \\
+Audio &
+Voz inteligible en los asientos previstos, sin eco ni cortes. &
+En cada asiento previsto se comprenden al menos 9 de 10 frases de prueba a volumen de uso normal; sin eco audible ni cortes. (Umbral didáctico a fijar antes de probar). &
+Prueba por asiento con interlocutor remoto o fuente de voz calibrada, puertas cerradas y configuración definitiva. &
+Protocolo con mapa de asientos y resultados por asiento; registro audiovisual. \\
+Sistema integrado &
+Operación conjunta de pantalla, cámara, audio, táctil y cliente de videoconferencia. &
+10 de 10 ciclos completos de inicio, conexión, audio/video, cambio de fuente o pantalla compartida y cierre, sin fallas ni reinicios no previstos. &
+Prueba funcional de integración con equipo remoto simulando el uso real. &
+Lista de verificación por ciclo, registro de eventos y capturas. \\
+Capacitación &
+Operadores designados inician, conectan y cierran una reunión sin ayuda externa. &
+100\,\% de los operadores designados completa el flujo sin ayuda externa y responde correctamente la lista de verificación. &
+Piloto individual con guion de inicio, conexión y cierre; máximo dos intentos. &
+Lista de asistencia, ficha de evaluación firmada y manual entregado. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{¿Qué condición de prueba necesitaría precisarse?}
+
+Antes de ejecutar las pruebas debe precisarse, por escrito: (i) la \textbf{red
+de prueba} (enlace, ancho de banda, latencia, jitter, pérdida de paquetes y
+horario); (ii) el \textbf{entorno acústico} (mapa de asientos, fuente y volumen
+de voz, puertas y condiciones de la sala); (iii) la \textbf{secuencia de
+integración} y las versiones de firmware, software y equipo remoto; (iv) la
+\textbf{duración, repeticiones y criterio de falla} (por ejemplo, qué significa
+``30 minutos estables'' y cuántos ciclos se exigen); y (v) los
+\textbf{responsables, fechas, formato de evidencia y criterio de aprobación}.
+En particular, ``voz inteligible'' y ``funcionamiento conjunto'' son
+expresiones vagas mientras no se definan el método, el umbral y la evidencia
+que permitirán declararlas conformes o no conformes.
+
+\section{Recursos y responsabilidades}
+
+\begin{table}[H]
+\centering
+\caption{Recursos para ejecutar pruebas y corregir observaciones.}
+\label{tab:recursos}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{T{1.7cm}T{4.2cm}T{5.0cm}T{5.7cm}}
+\toprule
+\textbf{Actividad} & \textbf{Recurso humano} & \textbf{Recurso físico / tecnológico} & \textbf{Justificación} \\
+\midrule
+Audio &
+Especialista TI/QA (verifica) y proveedor (corrige); al menos un oyente por asiento. &
+Sala equipada, micrófonos y altavoces, laptop con cliente de videoconferencia, red de prueba, sonómetro o aplicación de medición y mapa de asientos. &
+Permite comprobar la inteligibilidad en todos los asientos y ajustar volumen, ecualización o ubicación antes de reverificar. \\
+Integración &
+Especialista TI/QA, representante técnico del proveedor y un operador de la EPIIS. &
+Equipo completo instalado, laptop(s), cliente de videoconferencia, endpoint remoto, red de prueba, lista de verificación y versiones documentadas. &
+Reproduce el uso real y las fallas intermitentes; permite aislar si la causa está en equipos, red o configuración. \\
+Comunicación &
+Director del proyecto, Supervisor de la EPIIS y Especialista TI. &
+Correo institucional, plantillas de acta y protocolo, repositorio documental compartido y calendario de hitos. &
+Asegura avisos formales, plazos, acuse de recibo y trazabilidad de observaciones y decisiones. \\
+Capacitación &
+Instructor del proveedor, especialista TI y operadores designados de la EPIIS. &
+Sala equipada, manuales actualizados, lista de verificación de inicio/cierre y formato de evaluación. &
+Verifica que los operadores puedan usar el sistema sin ayuda y deja evidencia de la transferencia. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Matriz RACI}
+
+R: ejecuta; A: responde por el resultado; C: consultado; I: informado. Una sola
+A por actividad.
+
+\begin{table}[H]
+\centering
+\caption{Matriz RACI de la conformidad del sistema de videoconferencia.}
+\label{tab:raci}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{T{2.6cm}T{2.5cm}T{2.5cm}T{2.7cm}T{2.5cm}T{2.5cm}}
+\toprule
+\textbf{Actividad} & \textbf{Director} & \textbf{Proveedor} & \textbf{Especialista TI} & \textbf{Supervisor} & \textbf{Autoridad} \\
+\midrule
+Instalación & A & R & C & I & I \\
+Pruebas & A & C & R & C & I \\
+Correcciones & A & R & C & I & I \\
+Reverificación & A & C & R & C & I \\
+Conformidad & R & I & C & C & A \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Quién verifica y quién acepta.} La verificación técnica corresponde al
+Especialista TI (R en Pruebas y Reverificación), que contrasta los resultados
+con los criterios y reúne las evidencias; no debe autocertificar quien instala
+o corrige, es decir, el Proveedor. El Director responde por el proceso, el
+Supervisor vigila el cumplimiento contractual y la Autoridad competente (A en
+Conformidad) revisa el expediente y formaliza la aceptación mediante acta. La
+matriz no crea autoridad formal por sí misma: los roles deben designarse
+conforme a las normas vigentes de la institución. El TDR de 2021 se usa como
+caso técnico histórico, no como marco normativo actual.
+
+\section{Comunicación y decisión}
+
+\begin{table}[H]
+\centering
+\caption{Matriz de comunicaciones de la conformidad.}
+\label{tab:comunicaciones}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{T{1.8cm}T{3.2cm}T{3.6cm}T{3.2cm}T{4.2cm}}
+\toprule
+\textbf{Información} & \textbf{Emisor} & \textbf{Destinatario} & \textbf{Momento} & \textbf{Evidencia} \\
+\midrule
+Pruebas & Especialista TI (QA) & Director y Supervisor; copia al Proveedor & Al cerrar cada protocolo de prueba & Protocolo firmado y reporte de resultados con condiciones. \\
+Observaciones & Especialista TI / Supervisor & Director y Proveedor; copia a Autoridad & Al detectar la desviación o al cierre de la revisión preliminar & Registro de no conformidad o acta de observaciones con acuse. \\
+Subsanación & Proveedor & Director y Especialista TI; copia al Supervisor & Según plan de corrección y antes del plazo comprometido & Plan de acción, informe de subsanación y evidencia de cierre. \\
+Reverificación & Especialista TI & Director, Supervisor y Proveedor; copia a Autoridad & Después de cada corrección y antes de solicitar conformidad & Protocolo de reverificación bajo las mismas condiciones y resultados. \\
+Conformidad & Autoridad competente & Proveedor, Director, Supervisor y Especialista TI & Solo cuando la verificación técnica sea conforme y el expediente esté completo & Acta de conformidad firmada. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Las comunicaciones oficiales deben quedar por escrito y en un registro único
+(actas, correos con acuse o repositorio documental), con responsable y fecha.
+Las pruebas se informan al cerrar cada protocolo; las no conformidades se
+registran de inmediato y se escalan al Director si bloquean hitos; la
+conformidad solo se comunica después de la reverificación conforme.
+
+\section{Justificación de la decisión técnica}
+
+\begin{enumerate}
+\item \textbf{¿La instalación demuestra que la solución cumple su finalidad?}
+No. La finalidad es facilitar actividades educativas, de investigación y
+comunicación remota mediante un sistema de videoconferencia operativo; la
+instalación de equipos es solo una parte. Pantalla y cámara cumplen la
+especificación, pero el audio deficiente en algunos asientos, las fallas
+intermitentes de integración y las dos interrupciones en 30 minutos son
+observaciones críticas porque afectan directamente el uso y la continuidad del
+servicio. La capacitación no comprobada y la documentación incompleta impiden
+cerrar la aceptación. Se requieren pruebas adicionales: inteligibilidad por
+asiento, 30 minutos de continuidad con red y métricas definidas, ciclos
+repetidos de integración (inicio, conexión, audio/video, pantalla compartida y
+cierre), piloto de operación sin ayuda y revisión de manuales y
+configuraciones; todas con condiciones equivalentes y evidencia registrada.
+
+\item \textbf{¿Quién corrige y quién verifica? ¿Corresponde otorgar conformidad
+final si los criterios incumplidos son obligatorios?} El Proveedor corrige
+(R en Correcciones) y asume el retrabajo; el Especialista TI verifica y
+reverifica técnicamente (R en Pruebas y Reverificación) contra los criterios
+definidos; el Director responde por el proceso y el Supervisor controla el
+cumplimiento contractual; la Autoridad competente formaliza la aceptación (A en
+Conformidad). El proveedor no puede verificar su propia corrección. No
+corresponde otorgar la conformidad final si los criterios obligatorios siguen
+incumplidos: primero se registra la no conformidad, se exige un plan de
+corrección con plazos y evidencia, se ejecuta la subsanación y se reverifica.
+Una recepción provisional, si el contrato la prevé, debe ser expresa y con
+reservas; no equivale a la conformidad final.
+
+\item \textbf{¿Qué efectos tienen las subsanaciones en cronograma y costos?}
+Las correcciones y su reverificación consumen tiempo; si la actividad está en
+la ruta crítica o agota la holgura, desplazan la fecha de aceptación y cierre,
+y obligan a actualizar el cronograma y registrar la nueva fecha. No se deben
+eliminar pruebas indispensables para recuperar plazo. En costos producen
+retrabajo del proveedor, pruebas adicionales, horas de especialistas y
+supervisión, y posibles penalidades o costos por no disponibilidad del
+servicio; el costo de prevenir y evaluar es menor que el de una falla externa.
+Además, según el TDR histórico de 2021, el contratista brinda mantenimiento
+preventivo y correctivo durante dos años posteriores a la conformidad, por lo
+que postergar la aceptación también posterga los hitos asociados.
+\end{enumerate}
+
+\vspace{0.5em}
+\noindent\footnotesize\textit{Nota de alcance: TDR histórico de 2021 usado como
+caso técnico; el valor referencial S/\,45\,281,56 es histórico. El escenario de
+revisión preliminar y los umbrales propuestos son supuestos didácticos de esta
+práctica; no constituyen hechos históricos, cláusulas del TDR ni normativa
+vigente.}

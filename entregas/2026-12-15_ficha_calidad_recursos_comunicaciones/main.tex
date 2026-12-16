@@ -1,0 +1,41 @@
+% Template:     Reporte LaTeX (Template-Reporte de Pablo Pizarro R.)
+% Documento:    Ficha de lectura y práctica guiada — 15/12/2026
+% Basado en ~/tex-documents/templates/reporte
+
+\documentclass[
+	spanish,
+	letterpaper,
+	oneside
+]{article}
+
+% INFORMACIÓN DEL DOCUMENTO
+\def\documenttitle {¿Es suficiente instalar los equipos?}
+\def\documentsubtitle {Ficha de lectura y práctica guiada}
+\def\documentsubject {Gestión de la calidad, recursos y comunicaciones}
+\def\documentdate {15/12/2026}
+
+\def\documentauthor {Equipo Gatos Conectando}
+\def\coursename {Formulación y Proyectos de TI}
+\def\coursecode {IF483BIN}
+
+\def\universityname {Universidad Nacional de San Antonio Abad del Cusco}
+\def\universityfaculty {Facultad de Ingeniería Eléctrica, Electrónica, Informática y Mecánica}
+\def\universitydepartment {Escuela Profesional de Ingeniería Informática y de Sistemas}
+\def\universitydepartmentimage {departamentos/fcfm}
+\def\universitylocation {Cusco, Perú}
+
+% IMPORTACIÓN DEL TEMPLATE
+\input{template}
+
+\begin{document}
+
+% CONFIGURACIÓN DE PÁGINA Y ENCABEZADOS
+\templatePagecfg
+\templateFinalcfg
+
+% TÍTULO
+\inserttitle
+
+\input{contenido}
+
+\end{document}

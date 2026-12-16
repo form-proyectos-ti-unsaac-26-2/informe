@@ -30,6 +30,7 @@ library.bib                   Fuentes bibliográficas del informe
 natnumurl.bst                 Estilo bibtex numerado con URL (el que usa el documento)
 data-adicional/               Borradores de la V2 (ver su propio AGENTS.md)
 contexto/                     Insumos y avances del equipo (ver su propio AGENTS.md)
+entregas/                     Fichas y trabajos del curso que no son el informe (ver su AGENTS.md)
 img/                          Imágenes (defaultimagefolder del template)
   figura1-conexion-inalambrica.png
   figura2-conexion-cableada.png
@@ -64,8 +65,8 @@ LICENSE                       Licencia MIT del template original
 El corpus documental del curso (diapositivas de la profesora, fichas, consignas
 y el caso TDR 2021) **no vive aquí**: está en el repositorio hermano
 `form-proyectos-ti-unsaac-26-2/material`. Este repo solo compila el informe y
-conserva lo producido por el equipo (`data-adicional/` y `contexto/`). Nada de
-`main.tex` depende de aquel repositorio.
+conserva lo producido por el equipo (`data-adicional/`, `contexto/` y
+`entregas/`). Nada de `main.tex` depende de aquel repositorio.
 
 ## Dónde se escribe
 
@@ -84,6 +85,9 @@ conserva lo producido por el equipo (`data-adicional/` y `contexto/`). Nada de
    cronograma corregido, cotización y solicitud de cotización) convertidos a
    Markdown. No se enlaza desde `main.tex`; su propio `AGENTS.md` documenta
    procedencia, cifras y discrepancias.
+8. `entregas/`: trabajos y fichas del curso que no son secciones del informe
+   (por ejemplo, la ficha de calidad del 15/12/2026). Cada carpeta conserva su
+   fuente LaTeX; su propio `AGENTS.md` lista las entregas y cómo compilarlas.
 
 ## Configuración (`src/config.tex`)
 

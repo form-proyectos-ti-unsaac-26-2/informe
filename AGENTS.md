@@ -29,6 +29,7 @@ Makefile                      Pipeline de compilación
 library.bib                   Fuentes bibliográficas del informe
 natnumurl.bst                 Estilo bibtex numerado con URL (el que usa el documento)
 data-adicional/               Borradores de la V2 (ver su propio AGENTS.md)
+contexto/                     Insumos y avances del equipo (ver su propio AGENTS.md)
 img/                          Imágenes (defaultimagefolder del template)
   figura1-conexion-inalambrica.png
   figura2-conexion-cableada.png
@@ -60,11 +61,11 @@ src/
 LICENSE                       Licencia MIT del template original
 ```
 
-El corpus documental del curso (diapositivas de la profesora, fichas, consigna
-de la V1 y el caso TDR 2021) **no vive aquí**: está en el repositorio hermano
+El corpus documental del curso (diapositivas de la profesora, fichas, consignas
+y el caso TDR 2021) **no vive aquí**: está en el repositorio hermano
 `form-proyectos-ti-unsaac-26-2/material`. Este repo solo compila el informe y
-conserva lo producido por el equipo (`data-adicional/`). Nada de `main.tex`
-depende de aquel repositorio.
+conserva lo producido por el equipo (`data-adicional/` y `contexto/`). Nada de
+`main.tex` depende de aquel repositorio.
 
 ## Dónde se escribe
 
@@ -79,6 +80,10 @@ depende de aquel repositorio.
 6. `data-adicional/`: borradores de la V2 — requisitos replanteados, plan de
    involucramiento, instrumento de entrevista y trazabilidad. No se enlaza desde
    `main.tex`; su propio `AGENTS.md` explica qué es y en qué se basa.
+7. `contexto/`: avances e insumos producidos por el equipo (presupuesto V2,
+   cronograma corregido, cotización y solicitud de cotización) convertidos a
+   Markdown. No se enlaza desde `main.tex`; su propio `AGENTS.md` documenta
+   procedencia, cifras y discrepancias.
 
 ## Configuración (`src/config.tex`)
 
